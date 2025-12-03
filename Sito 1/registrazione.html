@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrazione</title>
+    <link rel="icon" href="img/img-logo.jpg">
+    <link rel="stylesheet" href="css/registrazione.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="imgLogo">
+            <img src="img/img-logo.jpg" alt="">
+        </div>
+    </header>
+    <nav>
+        <ul>
+
+            <div class="li" onmouseover="cambiaIcona('home')" id="home" name="home" onmouseout="cambiaIcona('home')" onclick="alert(`Effettuare l'accesso.`)">
+                <img src="img/home1.png" alt="" id="homeImg" name="homeImg">
+                <li>Home</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('shop')" id="shop" name="shop" onmouseout="cambiaIcona('shop')" onclick="alert(`Effettuare l'accesso.`)">
+                <img src="img/shop1.png" alt="" id="shopImg" name="shopImg">
+                <li>Shop</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('cart')" id="cart" name="cart" onmouseout="cambiaIcona('cart')" onclick="alert(`Effettuare l'accesso.`)">
+                <img src="img/cart1.png" alt="" id="cartImg" name="cartImg">
+                <li>Cart</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('user')" id="user" name="user" onmouseout="cambiaIcona('user')" onclick="alert(`Effettuare l'accesso.`)">
+                <img src="img/user1.png" alt="" id="userImg" name="userImg">
+                <li>Personal Area</li>
+            </div>
+
+        </ul>
+    </nav>
+    <main>
+
+        <!-- Blocco Registrazione -->
+        <div class="scheda">
+            <div class="sottotitolo">
+                <h2>Registrazione</h2>
+            </div>
+            <form action="" method="post">
+                <fieldset>
+                    <input type="text" id="username" name="username" autocomplete="off" maxlength="12" required>
+                    <label for="username">Username:</label>
+                    <img src="img/username.png" alt="">
+                </fieldset>
+                <fieldset>
+                    <input type="password" name="password" id="password" autocomplete="off" minlength="8" maxlength="12" required>
+                    <label for="password">Password:</label>
+                    <img src="img/password.png" alt="">
+                </fieldset>
+                <fieldset>
+                    <input type="text" name="confermaPassword" id="confermaPassword" autocomplete="off" minlength="8" maxlength="12" required>
+                    <label for="confermaPassword">Password:</label>
+                    <img src="img/password.png" alt="">
+                </fieldset>
+                <div class="pulsante">
+                    <button type="button" id="login" name="login" onclick="registration()">Registrati</button>
+                </div>
+                <div class="register">
+                    <h3>Hai già un account?</h3>
+                    <a href="index.html">Accedi</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <h4>© Created by Da Re Moreira Ludovico</h4>
+    </footer>
+</body>
+</html>

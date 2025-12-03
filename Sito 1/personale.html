@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Area</title>
+    <link rel="icon" href="img/img-logo.jpg">
+    <link rel="stylesheet" href="css/personale.css">
+    <script src="js/script.js"></script>
+</head>
+<body onload="loadPersonal()">
+    <header>
+        <div class="imgLogo">
+            <img src="img/img-logo.jpg" alt="">
+        </div>
+    </header>
+    <nav>
+        <ul>
+
+            <div class="li" onmouseover="cambiaIcona('home')" id="home" name="home" onmouseout="cambiaIcona('home')" onclick="window.location.href = 'home.html'">
+                <img src="img/home1.png" alt="" id="homeImg" name="homeImg">
+                <li>Home</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('shop')" id="shop" name="shop" onmouseout="cambiaIcona('shop')" onclick="window.location.href = 'shop.html'">
+                <img src="img/shop1.png" alt="" id="shopImg" name="shopImg">
+                <li>Shop</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('cart')" id="cart" name="cart" onmouseout="cambiaIcona('cart')" onclick="vaiCarrello()">
+                <img src="img/cart1.png" alt="" id="cartImg" name="cartImg">
+                <li>Cart</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('user')" id="user" name="user" onmouseout="cambiaIcona('user')" onclick="alert(`Sei già in questa pagina.`)">
+                <img src="img/user1.png" alt="" id="userImg" name="userImg">
+                <li>Personal Area</li>
+            </div>
+
+        </ul>
+    </nav>
+    <main>
+
+        <!-- Blocco Area Personale -->
+        <div id="personalBlock" name="personalBlock">
+
+        <div class="intestazione">
+            <h1><em>Personal Area</em></h1>
+        </div>
+
+        <div class="scheda" id="card" name="card">
+            <div class="sottotitolo">
+                <h3 id="sottotitolo" name="sottotitolo">I tuoi dati:</h3>
+            </div>
+            
+            <form action="" method="post" id="loginForm" name="loginForm">
+                <fieldset>
+                    <input type="text" name="username" id="username" value="" maxlength="12" autocomplete="off">
+                    <label for="username">Username:</label>
+                </fieldset>
+                <fieldset>
+                    <input type="password" name="password" id="password" value="" maxlength="12" autocomplete="off">
+                    <label for="password">Password:</label>
+                    <img class="imgPassword" id="eyePassword" src="img/show-password.png" alt="" onclick="showPassword()">
+                </fieldset>
+            </form>
+
+            <div class="bottoni">
+                <div class="annulla" id="btnAnnulla" name="btnAnnulla" onclick="annulla()">Annulla</div>
+                <div class="modifica" id="btnModifica" name="btnModifica" onclick="change()">Modifica</div>
+                <div class="salva" id="btnSalva" name="btnSalva" onclick="save()">Salva</div>
+            </div>
+
+            <div class="esci">
+                <div class="pulsante" onclick="exit()">
+                    <button type="button">Logout</button>
+                    <img src="img/logout.png" alt="">
+                </div>
+                <div class="pulsante" onmouseover="changeIcon('hover')" onmouseout="changeIcon('normal')" onclick="cancella()">
+                    <button type="button">Elimina</button>
+                    <img src="img/delete-normal.png" alt="" id="imgDelete" name="imgDelete">
+                </div>
+                
+            </div>
+
+        </div>
+
+        <div class="boxOrdini">
+            
+            <div class="sottotitolo">
+                <h3>I tuoi ordini:</h3>
+            </div>
+
+            <div class="nulla" id="nulla" name="nulla">
+                <h2>Non hai effettuato ordini.</h2>
+            </div>
+
+            <div class="ordini" id="ordini" name="ordini">
+                
+            </div>
+
+        </div>
+
+        </div>
+
+    </main>
+    <footer>
+        <h4>© Created by Da Re Moreira Ludovico</h4>
+    </footer>
+</body>
+</html>

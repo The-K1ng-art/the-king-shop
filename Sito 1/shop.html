@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="icon" href="img/img-logo.jpg">
+    <link rel="stylesheet" href="css/shop.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header id="header" name="header">
+        <div class="imgLogo">
+            <img src="img/img-logo.jpg" alt="">
+        </div>
+    </header>
+    <nav id="nav" name="nav">
+        <ul>
+
+            <div class="li" onmouseover="cambiaIcona('home')" id="home" name="home" onmouseout="cambiaIcona('home')" onclick="window.location.href = 'home.html'">
+                <img src="img/home1.png" alt="" id="homeImg" name="homeImg">
+                <li>Home</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('shop')" id="shop" name="shop" onmouseout="cambiaIcona('shop')" onclick="alert(`Sei già in questa pagina.`)">
+                <img src="img/shop1.png" alt="" id="shopImg" name="shopImg">
+                <li>Shop</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('cart')" id="cart" name="cart" onmouseout="cambiaIcona('cart')" onclick="vaiCarrello()">
+                <img src="img/cart1.png" alt="" id="cartImg" name="cartImg">
+                <li>Cart</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('user')" id="user" name="user" onmouseout="cambiaIcona('user')" onclick="window.location.href = 'personale.html'">
+                <img src="img/user1.png" alt="" id="userImg" name="userImg">
+                <li>Personal Area</li>
+            </div>
+
+        </ul>
+    </nav>
+    <main id="main" name="main">
+
+        <!-- Blocco Shop -->
+
+        <div class="filter">
+            <img src="img/freccia.png" alt="" onclick="apriTendina()" id="imgTendina" name="imgTendina">
+            <div class="list" id="tendina" name="tendina">
+                <h3 onclick="window.location.href = `#uomo`"><em>Uomo</em></h3>
+                <h3 onclick="window.location.href = `#donna`"><em>Donna</em></h3>
+                <h3 onclick="window.location.href = `#anelli`"><em>Anelli</em></h3>
+                <h3 onclick="window.location.href = `#collane`"><em>Collane</em></h3>
+                <h3 onclick="window.location.href = `#orecchini`"><em>Orecchini</em></h3>
+            </div>
+        </div>
+
+        <div class="titolo">
+            <h1><em>Shop</em></h1>
+            
+        </div>
+        <div class="articoli">
+
+            <div class="id" id="uomo" name="uomo"></div>
+            <div class="gruppo">
+                <div class="denominazione">
+                    <h2>- Uomo -</h2>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Pioniere', 1926.95, 'img/anello-uomo1.avif')">
+                            <img src="img/anello-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Pioniere</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.18crt</div>
+                        <div class="prezzo">1.926,95 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Fortezza', 1999.00, 'img/anello-uomo2.avif')">
+                            <img src="img/anello-uomo2.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Fortezza</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.336crt</div>
+                        <div class="prezzo"><del>2.319,65 €</del> 1.999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Eclissi', 940.10, 'img/anello-uomo3.avif')">
+                            <img src="img/anello-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Eclissi</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.045crt</div>
+                        <div class="prezzo">940,10 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Zen', 1116.05, 'img/collana-uomo1.avif')">
+                            <img src="img/collana-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Zen</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.03crt</div>
+                        <div class="prezzo">1.116,05 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Dominus', 1999.00, 'img/collana-uomo2.jpg')">
+                            <img src="img/collana-uomo2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Dominus</em></h1>
+                        </div>
+                        <div class="nome">Oro Rosso 18K - Diamante VVS 0.12crt</div>
+                        <div class="prezzo"><del>2.703,00 €</del> 1.999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Fortis', 1281.80, 'img/collana-uomo3.avif')">
+                            <img src="img/collana-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Fortis</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.09crt</div>
+                        <div class="prezzo">1.281,80 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Luce', 699.00, 'img/orecchino-uomo1.avif')">
+                            <img src="img/orecchino-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Luce</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.25crt</div>
+                        <div class="prezzo"><del>1.030,20 €</del> 699,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Zenith', 356.15, 'img/orecchino-uomo2.avif')">
+                            <img src="img/orecchino-uomo2.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Zenith</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VS 0.1crt</div>
+                        <div class="prezzo">356,15 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Encanto', 364.65, 'img/orecchino-uomo3.avif')">
+                            <img src="img/orecchino-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Encanto</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.03crt</div>
+                        <div class="prezzo">364,65 €</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="id" id="donna" name="donna"></div>
+            <div class="gruppo">
+                <div class="denominazione">
+                    <h2>- Donna -</h2>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Infinito', 1850.00, 'img/anello-donna1.jpg')">
+                            <img src="img/anello-donna1.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Infinito</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.5crt</div>
+                        <div class="prezzo">1.850,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Promessa', 780.00, 'img/anello-donna2.jpg')">
+                            <img src="img/anello-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Promessa</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.3crt</div>
+                        <div class="prezzo">780,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Divina', 1499.00, 'img/anello-donna3.jpg')">
+                            <img src="img/anello-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Divina</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.52crt</div>
+                        <div class="prezzo"><del>1.990,00 €</del> 1.499,00 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Regina di Cuori', 1300.05, 'img/collana-donna1.jpg')">
+                            <img src="img/collana-donna1.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Regina di Cuori</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.08crt</div>
+                        <div class="prezzo">1.300,05 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Pura Essenza', 1500.00, 'img/collana-donna2.jpg')">
+                            <img src="img/collana-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Pura Essenza</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.055crt</div>
+                        <div class="prezzo">1.500,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Ophelia', 1281.80, 'img/collana-donna3.jpg')">
+                            <img src="img/collana-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Ophelia</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.04crt</div>
+                        <div class="prezzo">1.281,80 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Rugiada', 999.00, 'img/orecchino-donna1.webp')">
+                            <img src="img/orecchino-donna1.webp" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Rugiada</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.25crt</div>
+                        <div class="prezzo"><del>1.270,00 €</del> 999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Stella Polare', 1070.00, 'img/orecchino-donna2.jpg')">
+                            <img src="img/orecchino-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Stella Polare</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.5crt</div>
+                        <div class="prezzo">1.070,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Goccia di Luna', 1050.00, 'img/orecchino-donna3.jpg')">
+                            <img src="img/orecchino-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Goccia di Luna</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.4crt</div>
+                        <div class="prezzo">1.050,00 €</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="id" id="anelli" name="anelli"></div>
+            <div class="gruppo">
+                <div class="denominazione">
+                    <h2>- Anelli -</h2>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Infinito', 1850.00, 'img/anello-donna1.jpg')">
+                            <img src="img/anello-donna1.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Infinito</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.5crt</div>
+                        <div class="prezzo">1.850,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Pioniere', 1926.95, 'img/anello-uomo1.avif')">
+                            <img src="img/anello-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Pioniere</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.18crt</div>
+                        <div class="prezzo">1.926,95 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Promessa', 780.00, 'img/anello-donna2.jpg')">
+                            <img src="img/anello-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Promessa</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.3crt</div>
+                        <div class="prezzo">780,00 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Fortezza', 1999.00, 'img/anello-uomo2.avif')">
+                            <img src="img/anello-uomo2.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Fortezza</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VSS 0.336crt</div>
+                        <div class="prezzo"><del>2.319,65 €</del> 1.999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Divina', 1499.00, 'img/anello-donna3.jpg')">
+                            <img src="img/anello-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Divina</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VSS 0.052crt</div>
+                        <div class="prezzo"><del>1.990,00 €</del> 1.499,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Eclissi', 940.10, 'img/anello-uomo3.avif')">
+                            <img src="img/anello-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Eclissi</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.045crt</div>
+                        <div class="prezzo">940,10 €</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="id" id="collane" name="collane"></div>
+            <div class="gruppo">
+                <div class="denominazione">
+                    <h2>- Collane -</h2>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Regina di Cuori', 1300.05, 'img/collana-donna1.jpg')">
+                            <img src="img/collana-donna1.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Regina di Cuori</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.08crt</div>
+                        <div class="prezzo">1.300,05 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Zen', 1116.05, 'img/collana-uomo1.avif')">
+                            <img src="img/collana-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Zen</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.03crt</div>
+                        <div class="prezzo">1.116,05 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Pura Essenza', 1500.00, 'img/collana-donna2.jpg')">
+                            <img src="img/collana-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Pura Essenza</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.055crt</div>
+                        <div class="prezzo">1.500,00 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Dominus', 1999.00, 'img/collana-uomo2.jpg')">
+                            <img src="img/collana-uomo2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Dominus</em></h1>
+                        </div>
+                        <div class="nome">Oro Rosso 18K - Diamante VVS 0.12crt</div>
+                        <div class="prezzo"><del>2.703,00 €</del> 1.999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Ophelia', 1281.80, 'img/collana-donna3.jpg')">
+                            <img src="img/collana-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Ophelia</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.04crt</div>
+                        <div class="prezzo">1.281,80 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Fortis', 1281.80, 'img/collana-uomo3.avif')">
+                            <img src="img/collana-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Fortis</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VVS 0.09crt</div>
+                        <div class="prezzo">1.281,80 €</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="id" id="orecchini" name="orecchini"></div>
+            <div class="gruppo">
+                <div class="denominazione">
+                    <h2>- Orecchini -</h2>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Rugiada', 999.00, 'img/orecchino-donna1.webp')">
+                            <img src="img/orecchino-donna1.webp" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Rugiada</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.25crt</div>
+                        <div class="prezzo"><del>1.270,00 €</del> 999,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="imgSconto" src="img/sconto.png" alt="">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Luce', 699.00, 'img/orecchino-uomo1.avif')">
+                            <img src="img/orecchino-uomo1.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Luce</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.25crt</div>
+                        <div class="prezzo"><del>1.030,20 €</del> 699,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Stella Polare', 1070.00, 'img/orecchino-donna2.jpg')">
+                            <img src="img/orecchino-donna2.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Stella Polare</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.5crt</div>
+                        <div class="prezzo">1.070,00 €</div>
+                    </div>
+                </div>
+                <div class="prodotti">
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Zenith', 356.15, 'img/orecchino-uomo2.avif')">
+                            <img src="img/orecchino-uomo2.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Zenith</em></h1>
+                        </div>
+                        <div class="nome">Oro Giallo 18K - Diamante VS 0.1crt</div>
+                        <div class="prezzo">356,15 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Goccia di Luna', 1050.00, 'img/orecchino-donna3.jpg')">
+                            <img src="img/orecchino-donna3.jpg" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Goccia di Luna</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VS 0.4crt</div>
+                        <div class="prezzo">1.050,00 €</div>
+                    </div>
+                    <div class="prodotto">
+                        <div class="imgProdotto">
+                            <img class="addCart" src="img/addCart.png" alt="" onclick="addToCart('Encanto', 364.65, 'img/orecchino-uomo3.avif')">
+                            <img src="img/orecchino-uomo3.avif" alt="">
+                        </div>
+                        <div class="nome">
+                            <h1><em>Encanto</em></h1>
+                        </div>
+                        <div class="nome">Oro Bianco 18K - Diamante VVS 0.03crt</div>
+                        <div class="prezzo">364,65 €</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <footer id="footer" name="footer">
+        <h4>© Created by Da Re Moreira Ludovico</h4>
+    </footer>
+
+    <div class="avviso" id="alert" name="alert">Prodotto Aggiunto al Carrello.</div>
+
+</body>
+</html>

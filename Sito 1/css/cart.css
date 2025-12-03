@@ -1,0 +1,348 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+picture {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: 400;
+}
+
+body {
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+img,
+picture {
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {  
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+    overflow: scroll;
+    background-color: #e7f0fa;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding-block: 2rem;
+    background-color: #020f1e;
+    height: fit-content;
+}
+
+.imgLogo {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 2rem;
+    border: 0.1rem solid #133258;
+    box-shadow: 10px 10px 100px #0d2440;
+    overflow: hidden;
+}
+
+header img {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.5);
+}
+
+header img:hover {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.8);
+}
+
+nav {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    opacity: 0.6;
+}
+
+nav:hover {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    opacity: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.li {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    gap: 0.5rem;
+    height: fit-content;
+    width: fit-content;
+    margin-block: 1rem;
+    padding-inline: 0.5rem;
+}
+
+.li:nth-child(3) {
+    transform: translate(0, -20%);
+    border-inline: 0.1rem solid #e7f0fa;
+}
+
+.li:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+}
+
+.li img {
+    width: 1.5rem;
+}
+
+.li li {
+    font-weight: 600;
+    color: black;
+    list-style: none;
+}
+
+.li:hover li {
+    color: white;
+    cursor: pointer;
+}
+
+main {
+    min-height: 100vh;
+    background-color: #e7f0fa;
+}
+
+.titolo {
+    display: flex;
+    justify-content: center;
+    border-bottom: 0.1rem solid #7ba4d0;
+    margin-block-start: 5rem;
+    margin-block-end: 2rem;
+    margin-inline: 10rem;
+}
+
+.titolo h1 {
+    color: #0d2440;
+    margin-block: 2rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.prodotto {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    margin-inline: 10rem;
+    padding-inline-end: 2rem;
+    margin-block: 3rem;
+    box-shadow: 10px 10px 10px #7ba4d0;
+    transform: translate(0, 0);
+}
+
+.prodotto:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -10%);
+    box-shadow: 10px 10px 10px #020f1e;
+    background-color: #7ba4d0;
+}
+
+.imgProdotto {
+    width: 10rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    border-inline-end: 0.1rem solid #020f1e;
+}
+
+.imgProdotto img {
+    transition: all 0.5s ease-in-out;
+    width: 100%;
+    transform: scale(1);
+}
+
+.imgProdotto img:hover {
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.2);
+}
+
+.rimuovi button {
+    transition: all 0.5s ease-in-out;
+    border-radius: 0.5rem;
+    border: 0.1rem solid #020f1e;
+    padding: 0.5rem;
+    background-color: white;
+    transform: translate(0, 0);
+}
+
+.rimuovi button:hover {
+    cursor: pointer;
+    transform: translate(0, -20%);
+    background-color: red;
+    box-shadow: 5px 5px 10px rgba(229, 42, 42, 0.632);
+    color: white;
+}
+
+.costi {
+    border-top: 0.1rem solid #020f1e;
+    margin-inline: 10rem;
+    margin-block-end: 5rem;
+    padding-block-start: 1rem;
+    position: relative;
+}
+
+.costi img {
+    transition: all 0.5s ease-in-out;
+    transform: rotate(0);
+    position: absolute;
+    width: 2rem;
+    justify-self: center;
+    bottom: 0;
+    z-index: 2;
+    border-radius: 100%;
+}
+
+.costi img.rotated {
+    transition: all 0.5s ease-in-out;
+    transform: rotate(180deg);
+    border-radius: 100%;
+}
+
+.costi img:hover {
+    cursor: pointer;
+}
+
+.info {
+    transition: all 0.5s ease-in-out;
+    overflow: hidden;
+    height: 0;
+}
+
+.info.open {
+    transition: all 0.5s ease-in-out;
+    overflow: hidden;
+    height: 8rem;
+}
+
+.costo {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: space-between;
+    transform: translate(0, 0);
+    background-color: #e7f0fa;
+    border-radius: 0.5rem;
+    box-shadow: 10px 10px 10px #e7f0fa;
+}
+
+.costo:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -10%);
+    background-color: #7ba4d0;
+    box-shadow: 10px 10px 10px #020f1e;
+}
+
+.totale {
+    border-bottom: 0.1rem solid #020f1e;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 0.5rem;
+}
+
+.bottone {
+    display: flex;
+    justify-content: center;
+    margin-inline: 10rem;
+    margin-block-end: 2rem;
+}
+
+.bottone button {
+    transition: all 1s ease-in-out;
+    border-radius: 0.5rem;
+    background-color: #e7f0fa;
+    border: 0.1rem solid #020f1e;
+    box-shadow: 10px 10px 10px #7ba4d0;
+    width: 10%;
+    height: 3rem;
+    font-weight: 600;
+}
+
+.bottone button:hover {
+    transition: all 1s ease-in-out;
+    border-radius: 0.5rem;
+    border: 0.1rem solid #020f1e;
+    width: 100%;
+    cursor: pointer;
+    background-color: #7ba4d0;
+    box-shadow: 10px 10px 10px #133258;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #020f1e;
+    padding-block: 1rem;
+}
+
+footer h4 {
+    color: white;
+}

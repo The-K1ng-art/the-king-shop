@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="icon" href="img/img-logo.jpg">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/script.js"></script>
+</head>
+<body onload="homeStart()">
+    <header id="header" name="header">
+        <div class="imgLogo">
+            <img src="img/img-logo.jpg" alt="">
+        </div>
+    </header>
+    <nav id="nav" name="nav">
+        <ul>
+
+            <div class="li" onmouseover="cambiaIcona('home')" id="home" name="home" onmouseout="cambiaIcona('home')" onclick="alert(`Sei già in questa pagina.`)">
+                <img src="img/home1.png" alt="" id="homeImg" name="homeImg">
+                <li>Home</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('shop')" id="shop" name="shop" onmouseout="cambiaIcona('shop')" onclick="window.location.href = 'shop.html'">
+                <img src="img/shop1.png" alt="" id="shopImg" name="shopImg">
+                <li>Shop</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('cart')" id="cart" name="cart" onmouseout="cambiaIcona('cart')" onclick="vaiCarrello()">
+                <img src="img/cart1.png" alt="" id="cartImg" name="cartImg">
+                <li>Cart</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('user')" id="user" name="user" onmouseout="cambiaIcona('user')" onclick="window.location.href = 'personale.html'">
+                <img src="img/user1.png" alt="" id="userImg" name="userImg">
+                <li>Personal Area</li>
+            </div>
+
+        </ul>
+    </nav>
+    <main id="main" name="main">
+
+        <!-- Blocco Home -->
+        <div class="titolo">
+            <h1><em>Home</em></h1>
+        </div>
+        <div class="box">
+            <div class="blocco">
+                <div class="opzione" onclick="window.location.href = `shop.html#uomo`">
+                    <div class="imgOpzione">
+                        <img src="img/img-uomo.avif" alt="">
+                    </div>
+                    <div class="denominazione">
+                        <h2><em>Uomo</em></h2>
+                    </div>
+                </div>
+                <div class="opzione" onclick="window.location.href = `shop.html#donna`">
+                    <div class="imgOpzione">
+                        <img src="img/img-donna.webp" alt="">
+                    </div>
+                    <div class="denominazione">
+                        <h2><em>Donna</em></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="blocco">
+                <div class="opzione" onclick="window.location.href = `shop.html#anelli`">
+                    <div class="imgOpzione">
+                        <img src="img/img-anelli.jpg" alt="">
+                    </div>
+                    <div class="denominazione">
+                        <h2><em>Anelli</em></h2>
+                    </div>
+                </div>
+                <div class="opzione" onclick="window.location.href = `shop.html#collane`">
+                    <div class="imgOpzione">
+                        <img src="img/img-collana.webp" alt="">
+                    </div>
+                    <div class="denominazione">
+                        <h2><em>Collane</em></h2>
+                    </div>
+                </div>
+                <div class="opzione" onclick="window.location.href = `shop.html#orecchini`">
+                    <div class="imgOpzione">
+                        <img src="img/img-orecchini.jpg" alt="">
+                    </div>
+                    <div class="denominazione">
+                        <h2><em>Orecchini</em></h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+    </main>
+    <footer id="footer" name="footer">
+        <h4>© Created by Da Re Moreira Ludovico</h4>
+    </footer>
+
+    <div class="banner" id="banner" name="banner">
+        <div class="sottotitolo">
+            <h1 id="timer" name="timer">10</h1>
+            <h1>Offerte Black Friday</h1>
+            <img src="img/img-close.png" alt="" onclick="closeBanner()">
+        </div>
+        <div class="contenuto">
+            <div class="descrizione">
+                <h2>Sconti fino al 50% per gli articoli con questo badge:</h2>
+            </div>
+            <div class="iconaBadge">
+                <img src="img/sconto.png" alt="">
+            </div>
+            <div class="oltre">
+                <h3>Inoltre:</h3>
+                <ul>
+                    <li>3 Articoli Diversi => - 15%</li>
+                    <li>5 Articoli Diversi => - 30%</li>
+                    <li>Spesa Minima 5.000 € => Spedizione Gratuita</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

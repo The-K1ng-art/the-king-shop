@@ -1,0 +1,363 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+picture {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: 400;
+}
+
+body {
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+img,
+picture {
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {  
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+    overflow: scroll;
+    background-color: #e7f0fa;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding-block: 2rem;
+    background-color: #020f1e;
+    height: fit-content;
+    pointer-events: none;
+}
+
+.imgLogo {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 2rem;
+    border: 0.1rem solid #133258;
+    box-shadow: 10px 10px 100px #0d2440;
+    overflow: hidden;
+}
+
+header img {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.5);
+}
+
+header img:hover {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.8);
+}
+
+nav {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    z-index: 1000;
+    top: 0;
+    opacity: 0.6;
+    pointer-events: none;
+    position: sticky;
+    top: 0;
+}
+
+nav:hover {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    opacity: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.li {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    gap: 0.5rem;
+    height: fit-content;
+    width: fit-content;
+    margin-block: 1rem;
+    padding-inline: 0.5rem;
+}
+
+.li:nth-child(1) {
+    transform: translate(0, -20%);
+    border-inline: 0.1rem solid #e7f0fa;
+}
+
+.li:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+}
+
+.li img {
+    width: 1.5rem;
+}
+
+.li li {
+    font-weight: 600;
+    color: black;
+    list-style: none;
+}
+
+.li:hover li {
+    color: white;
+    cursor: pointer;
+}
+
+main {
+    min-height: 100vh;
+    background-color: #e7f0fa;
+    pointer-events: none;
+}
+
+.titolo {
+    display: flex;
+    justify-content: center;
+    border-bottom: 0.1rem solid #7ba4d0;
+    margin-block-start: 5rem;
+    margin-block-end: 2rem;
+    margin-inline: 10rem;
+}
+
+.titolo h1 {
+    color: #0d2440;
+    margin-block: 2rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.box {
+    margin-inline: 25%;
+    margin-block-start: 5rem;
+}
+
+.blocco {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.opzione {
+    transition: all 0.5s ease-in-out;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    box-shadow: 10px 10px 10px #e7f0fa;
+    position: relative;
+    margin-block-end: 3rem;
+}
+
+.opzione:hover {
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    transform: translate(0, -3%);
+    box-shadow: 10px 10px 10px #020f1e;
+}
+
+.imgOpzione {
+    width: 20rem;
+    height: 20rem;
+    overflow: hidden;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+}
+
+.imgOpzione img {
+    transition: all 0.5s ease-in-out;
+    width: 100%;
+}
+
+.opzione:hover img {
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.1);
+}
+
+.denominazione {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    background-color: #e7f0fa;
+    border-bottom-right-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+    padding-block: 0.5rem;
+}
+
+.opzione:hover .denominazione {
+    transition: all 0.5s ease-in-out;
+    background-color: #7ba4d0;
+    border-bottom-right-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+}
+
+.banner {
+    transition: all 0.5s ease-in-out;
+    position: fixed;
+    justify-self: center;
+    width: 30rem;
+    height: 28rem;
+    top: 25%;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    box-shadow: 10px 10px 100px #020f1e;
+    background-color: white;
+    z-index: 1000;
+    display: block;
+    transform: translateX(0);
+}
+
+.banner.hidden {
+    transition: all 0.5s ease-in-out;
+    transform: translateX(-1000vw);
+}
+
+.sottotitolo {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-block-start: 1rem;
+    border-bottom: 0.1rem solid #020f1e;
+    padding-block-end: 1.5rem;
+    margin-inline: 1.5rem;
+}
+
+.sottotitolo > h1 {
+    font-weight: 600;
+}
+
+#timer {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.sottotitolo > img {
+    transition: all 0.5s ease-in-out;
+    position: absolute;
+    top: -0.5rem;
+    right: -1rem;
+    width: 1.5rem;
+    border-radius: 100%;
+}
+
+.sottotitolo > img:hover {
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    width: 2rem;
+}
+
+.contenuto {
+    width: 100%;
+}
+
+.descrizione {
+    display: flex;
+    justify-content: center;
+    margin-block-start: 1.5rem;
+}
+
+.descrizione h2 {
+    width: 17rem;
+}
+
+.iconaBadge {
+    display: flex;
+    justify-content: center;
+    margin-block-start: 1rem;
+}
+
+.iconaBadge img {
+    width: 5rem;
+    border: 0.1rem solid #020f1e;
+    border-radius: 100%;
+    padding: 0.5rem;
+}
+
+.oltre {
+    margin-block-start: 1rem;
+    border-top: 0.1rem solid #020f1e;
+}
+
+.oltre h3 {
+    text-align: center;
+}
+
+.oltre ul li {
+    text-align: start;
+    margin-inline: 10%;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #020f1e;
+    padding-block: 1rem;
+    pointer-events: none;
+}
+
+footer h4 {
+    color: white;
+}

@@ -1,0 +1,545 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+picture {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: 400;
+}
+
+body {
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+img,
+picture {
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {  
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+    overflow: scroll;
+    background-color: #e7f0fa;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding-block: 2rem;
+    background-color: #020f1e;
+    height: fit-content;
+}
+
+.imgLogo {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 2rem;
+    border: 0.1rem solid #133258;
+    box-shadow: 10px 10px 100px #0d2440;
+    overflow: hidden;
+}
+
+header img {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.5);
+}
+
+header img:hover {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    border-radius: 2rem;
+    transform: scale(1.8);
+}
+
+nav {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    opacity: 0.6;
+}
+
+nav:hover {
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    border-top: 0.1rem solid gray;
+    border-bottom: 0.1rem solid gray;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-color: #7ba4d0;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    opacity: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.li {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    gap: 0.5rem;
+    height: fit-content;
+    width: fit-content;
+    margin-block: 1rem;
+    padding-inline: 0.5rem;
+}
+
+.li:nth-child(4) {
+    transform: translate(0, -20%);
+    border-inline: 0.1rem solid #e7f0fa;
+}
+
+.li:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+}
+
+.li img {
+    width: 1.5rem;
+}
+
+.li li {
+    font-weight: 600;
+    color: black;
+    list-style: none;
+}
+
+.li:hover li {
+    color: white;
+    cursor: pointer;
+}
+
+main {
+    min-height: 100vh;
+    background-color: #e7f0fa;
+}
+
+.intestazione {
+    display: flex;
+    justify-content: center;
+    border-bottom: 0.1rem solid #7ba4d0;
+    margin-block-start: 5rem;
+    margin-block-end: 2rem;
+    margin-inline: 10rem;
+}
+
+.intestazione > h1 {
+    color: #0d2440;
+    margin-block: 2rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.scheda {
+    transition: all 0.5s ease-in-out;
+    margin-inline: 35%;
+    margin-block-start: 3rem;
+    border: 0.1rem solid black;
+    border-radius: 0.5rem;
+    background-color: white;
+    box-shadow: 10px 10px 30px #0d2440;
+    color: black;
+}
+
+.scheda.changed {
+    transition: all 0.5s ease-in-out;
+    border: 0.1rem solid black;
+    background-color: #020f1e;
+    box-shadow: 10px 10px 30px #133258;
+    color: white;
+}
+
+.sottotitolo {
+    display: flex;
+    justify-content: center;
+    margin-block: 1rem;
+}
+
+.sottotitolo > h3 {
+    font-weight: 600;
+    border-bottom: 0.1rem solid black;
+}
+
+.modifica {
+    display: flex;
+    justify-content: start;
+}
+
+.modifica input {
+    width: 5rem;
+}
+
+.modifica input:checked {
+    accent-color: #020f1e;
+    width: 5rem;
+    background-color: red;
+}
+
+#loginForm {
+    position: relative;
+}
+
+fieldset {
+    display: flex;
+    align-items: center;
+    margin-block: 1rem;
+    padding-block: 1rem;
+    border-radius: 0.5rem;
+    border: 0.1rem solid white;
+}
+
+#loginForm label {
+    transition: all 1s ease-in-out;
+    position: absolute;
+    width: fit-content;
+    font-weight: 600;
+    padding-inline-start: 0.1rem;
+    border-radius: 2rem;
+}
+
+#loginForm input {
+    transition: all 0.5s ease-in-out;
+    width: 50%;
+    margin-inline-start: 50%;
+    border-radius: 0.5rem;
+    background-color: white;
+    box-shadow: 5px 5px 10px black;
+    padding-inline-start: 0.5rem;
+}
+
+#loginForm input:focus {
+    transition: all 1s ease-in-out;
+    width: 100%;
+    margin: 0;
+    border-radius: 2rem;
+    box-shadow: 10px 10px 10px #2e5e99;
+    background-color: #e7f0fa;
+}
+
+#loginForm input:disabled {
+    transition: all 0.5s ease-in-out;
+    border: 0.1rem solid white;
+    background-color: transparent;
+    color: black;
+    box-shadow: 5px 5px 10px white;
+}
+
+#loginForm input:enabled {
+    transition: all 0.5s ease-in-out;
+    background-color: white;
+    border: 0.1rem solid #020f1e;
+    box-shadow: 5px 5px 10px black;
+}
+
+#loginForm input:focus + label {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -130%);
+    background-color: #020f1e;
+    border-radius: 2rem;
+}
+
+.imgPassword {
+    width: 2rem;
+    position: absolute;
+    right: 1.2rem;
+}
+
+.imgPassword:hover {
+    cursor: pointer;
+}
+
+.bottoni {
+    display: flex;
+    justify-content: end;
+    gap: 1rem;
+    padding-inline-end: 1rem;
+    margin-block: 1rem;
+}
+
+.annulla {
+    transition: all 0.5s ease-in-out;
+    border: 0.1rem solid white;
+    background-color: white;
+    border-radius: 0.5rem;
+    padding-inline: 0;
+    overflow: hidden;
+    width: 0;
+    text-align: center;
+}
+
+.annulla.show {
+    transition: all 0.5s ease-in-out;
+    width: 5rem;
+    padding-inline: 0.5rem;
+    border: 0.1rem solid #e7f0fa;
+    text-align: center;
+    background-color: #020f1e;
+    color: #e7f0fa;
+}
+
+.annulla:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+    background-color: rgba(229, 42, 42, 0.632);
+    box-shadow: 10px 10px 20px #133258;
+}
+
+.modifica {
+    transition: all 0.5s ease-in-out;
+    width: 5rem;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    padding-inline: 0.5rem;
+    overflow: hidden;
+    text-align: center;
+}
+
+.modifica.hide {
+    transition: all 0.5s ease-in-out;
+    width: 0;
+    border: 0;
+    padding-inline: 0;
+    overflow: hidden;
+    text-align: center;
+}
+
+.modifica:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+    background-color: #2e5e99;
+    box-shadow: 10px 10px 20px #133258;
+    color: white;
+}
+
+.salva {
+    transition: all 0.5s ease-in-out;
+    width: 0;
+    border: 0;
+    padding-inline: 0;
+    border-radius: 0.5rem;
+    text-align: center;
+    overflow: hidden;
+}
+
+.salva.show {
+    transition: all 0.5s ease-in-out;
+    width: 5rem;
+    padding-inline: 0.5rem;
+    border: 0.1rem solid #e7f0fa;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+.salva:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+    background-color: green;
+    box-shadow: 10px 10px 20px #133258;
+}
+
+.esci {
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    border-top: 0.1rem solid #020f1e;
+    margin-block: 1rem;
+    margin-inline: 1rem;
+    padding-block-start: 1rem;
+}
+
+.pulsante {
+    transition: all 0.5s ease-in-out;
+    width: 6rem;
+    position: relative;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transform: translate(0, 0);
+}
+
+.pulsante:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0, -20%);
+    cursor: pointer;
+}
+
+.pulsante:first-child:hover {
+    transition: all 0.5s ease-in-out;
+    background-color: #2e5e99;
+    box-shadow: 5px 5px 10px #133258;
+}
+
+.pulsante:last-child:hover {
+    transition: all 0.5s ease-in-out;
+    background-color: rgba(229, 42, 42, 0.632);
+    box-shadow: 5px 5px 10px rgba(229, 42, 42, 0.632);
+}
+
+.pulsante button {
+    width: 100%;
+    text-align: start;
+    border-radius: 0.5rem;
+    background-color: white;
+}
+
+.pulsante button:hover {
+    cursor: pointer;
+}
+
+.pulsante img {
+    position: absolute;
+    width: 1.5rem;
+    top: 0.2rem;
+    right: 0.2rem;
+}
+
+.boxOrdini {
+    margin-inline: 35%;
+    margin-block: 5rem;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    background-color: white;
+}
+
+.nulla {
+    display: flex;
+    justify-content: center;
+}
+
+.nulla h2 {
+    font-weight: 600;
+    text-align: center;
+}
+
+.prodotti {
+    height: 0;
+    overflow: hidden;
+}
+
+.prodotti.open {
+    height: fit-content;
+}
+
+.prodotto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 0.1rem solid #020f1e;
+    border-radius: 0.5rem;
+    padding-inline: 0.5rem;
+    padding-block: 0.5rem;
+    margin-inline: 0.5rem;
+    margin-block: 1rem;
+}
+
+.imgProdotto {
+    width: 3rem;
+    border: 0.1rem solid #020f1e;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.imgProdotto img {
+    transition: all 0.5s ease-in-out;
+    transform: scale(1);
+}
+
+.imgProdotto img:hover {
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.2);
+}
+
+.totale {
+    display: flex;
+    justify-content: center;
+    margin-block-end: 2rem;
+    gap: 1rem;
+    position: relative;
+    margin-inline: 15%;
+    padding-block: 0.5rem;
+    border-bottom: 0.1rem solid #020f1e;
+}
+
+.totale img {
+    transition: all 0.5s ease-in-out;
+    position: absolute;
+    width: 1.5rem;
+    left: 0;
+    bottom: 0.8rem;
+}
+
+.totale img:hover {
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    width: 2rem;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #020f1e;
+    padding-block: 1rem;
+}
+
+footer h4 {
+    color: white;
+}

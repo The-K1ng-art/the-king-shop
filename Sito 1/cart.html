@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="icon" href="img/img-logo.jpg">
+    <link rel="stylesheet" href="css/cart.css">
+    <script src="js/script.js"></script>
+</head>
+<body onload="showCart()">
+    <header>
+        <div class="imgLogo">
+            <img src="img/img-logo.jpg" alt="">
+        </div>
+    </header>
+    <nav>
+        <ul>
+
+            <div class="li" onmouseover="cambiaIcona('home')" id="home" name="home" onmouseout="cambiaIcona('home')" onclick="window.location.href = 'home.html'">
+                <img src="img/home1.png" alt="" id="homeImg" name="homeImg">
+                <li>Home</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('shop')" id="shop" name="shop" onmouseout="cambiaIcona('shop')" onclick="window.location.href = 'shop.html'">
+                <img src="img/shop1.png" alt="" id="shopImg" name="shopImg">
+                <li>Shop</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('cart')" id="cart" name="cart" onmouseout="cambiaIcona('cart')" onclick="alert('Sei già in questa pagina.')">
+                <img src="img/cart1.png" alt="" id="cartImg" name="cartImg">
+                <li>Cart</li>
+            </div>
+            <div class="li" onmouseover="cambiaIcona('user')" id="user" name="user" onmouseout="cambiaIcona('user')" onclick="window.location.href = 'personale.html'">
+                <img src="img/user1.png" alt="" id="userImg" name="userImg">
+                <li>Personal Area</li>
+            </div>
+
+        </ul>
+    </nav>
+    <main>
+
+        <!-- Blocco Cart -->
+
+        <div class="titolo">
+            <h1><em>Cart</em></h1>
+        </div>
+
+        <div id="boxArticoli" name="boxArticoli">
+
+        </div>
+
+        <div class="costi">
+            <img id="imgInfo" name="imgInfo" src="img/freccia.png" alt="" onclick="apriInfo()">
+            <div class="info" id="info" name="info">
+                <div class="costo">
+                    <h2>Sconto:</h2>
+                    <h2 id="sconto" name="sconto"></h2>
+                </div>
+                <div class="costo">
+                    <h2>Spedizione:</h2>
+                    <h2 id="spedizione" name="spedizione"></h2>
+                </div>
+                <div class="costo">
+                    <h2>IVA:</h2>
+                    <h2 id="iva" name="iva"></h2>
+                </div>
+                <hr>
+            </div>
+            
+            <div class="totale">
+                <h1>Totale:</h1>
+                <h1 id="totale" name="totale"></h1>
+            </div>
+            
+        </div>
+
+        <div class="bottone">
+            <button type="button" onclick="conferma()">Conferma</button>
+        </div>
+
+    </main>
+    <footer>
+        <h4>© Created by Da Re Moreira Ludovico</h4>
+    </footer>
+</body>
+</html>
